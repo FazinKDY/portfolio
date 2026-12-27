@@ -1,0 +1,310 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgb(15, 14, 53);
+    background-color: white;
+}
+
+a {
+    color: rgb(54, 54, 236);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- navbar ---------- */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgb(32, 32, 132);
+    padding: 10px 15px;
+    text-align: center;
+}
+
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px 25px;
+}
+
+.navbar a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #6af5ffc5;
+}
+
+/* ---------- hero ---------- */
+
+.hero {
+    background-color: rgb(207, 205, 223);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hello {
+    margin: 0;
+    font-weight: bold;
+    color: rgb(72, 72, 230);
+}
+
+.hero h1 {
+    margin: 5px 0;
+    font-size: clamp(30px, 6vw, 48px);
+}
+
+.hero h3 {
+    color: rgb(56, 56, 212);
+    font-size: 22px;
+    margin: 0 0 15px 0;
+}
+
+.intro {
+    max-width: 560px;
+    margin: 0 auto 30px auto;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 12px 26px;
+    background-color: rgb(35, 35, 196);
+    color: whitesmoke;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #3c2affb5;
+}
+
+/* ---------- sections ---------- */
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2,
+.skills-section h2 {
+    font-size: 34px;
+    margin-top: 0;
+}
+
+/* ---------- about ---------- */
+
+.about-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-wrap img {
+    border-radius: 20px;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 260px;
+    max-width: 440px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* ---------- skills ---------- */
+
+.skills-section {
+    background-color: rgb(218, 218, 233);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.learning {
+    margin-top: 25px;
+}
+
+.card .skill-logo {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 12px;
+    object-fit: contain;
+}
+
+.skill-logo-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.learning-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.learning-logos img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+/* ---------- cards (skills + projects) ---------- */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    padding: 20px;
+    background-color: white;
+    border: 1px solid rgb(129, 129, 155);
+    border-top: 5px solid blue;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.card:hover {
+    border-color: rgb(25, 25, 157);
+    border-top-color: blue;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: blue;
+}
+
+.project img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.tech {
+    font-size: 14px;
+}
+
+/* ---------- contact form ---------- */
+
+.grey {
+    background-color: rgb(195, 196, 207);
+}
+
+.form-box {
+    max-width: 420px;
+    margin: 20px auto 0 auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid rgb(195, 195, 235);
+    border-radius: 8px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    margin: 5px 0 15px 0;
+    padding: 8px;
+    border: 1px solid rgb(104, 104, 134);
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+button {
+    padding: 12px 26px;
+    background-color: rgb(14, 14, 105);
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: rgb(35, 35, 196);
+}
+
+.hidden-field {
+    position: absolute;
+    left: -9999px;
+}
+
+/* ---------- footer ---------- */
+
+.footer {
+    padding: 25px 20px;
+    background-color: rgb(32, 32, 132);
+    color: white;
+    text-align: center;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 60px 16px;
+    }
+
+    .section,
+    .skills-section {
+        padding: 40px 16px;
+    }
+
+    .about-wrap {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: left;
+    }
+}
