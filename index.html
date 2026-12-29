@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Muhammed Fazin EK, Python Full Stack Developer">
-    <title>Muhammed Fazin's Portfolio</title>
+    <title>Muhammed Fazin | Python Full Stack Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- navbar -->
-    <header>
+    <header class="site-header">
         <nav class="navbar">
-            <ul>
-                <li><a href="#home">Home</a></li>
+            <a class="brand" href="#home">Fazin<span>.</span></a>
+            <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -26,23 +26,31 @@
 
         <!-- hero -->
         <section class="hero" id="home">
-            <p class="hello">Hello, I Am</p>
-            <h1>MUHAMMED FAZIN EK</h1>
-            <h3>Python Full Stack Developer</h3>
-            <p class="intro">
-                Python Full Stack Developer in training, building responsive web applications
-                with Python, Flask, HTML, CSS and JavaScript. Currently learning Django, SQL
-                and React, and learning by building real projects.
-            </p>
-            <a class="btn" href="#projects">View My Projects</a>
-            <a class="btn" href="#contact">Contact Me</a>
+            <div class="hero-inner">
+                <p class="badge">Open to internships and freelance work</p>
+                <h1>Hi, I'm <span class="accent">Muhammed Fazin EK</span></h1>
+                <h2 class="role">Python Full Stack Developer</h2>
+                <p class="intro">
+                    I build responsive web applications with Python, Flask, HTML, CSS and
+                    JavaScript, and I'm learning Django, SQL and React by building real projects.
+                </p>
+                <div class="hero-buttons">
+                    <a class="btn btn-light" href="#projects">View My Projects</a>
+                    <a class="btn btn-ghost" href="#contact">Contact Me</a>
+                </div>
+                <div class="hero-links">
+                    <a href="https://github.com/FazinKDY" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/muhammed-fazin-ek" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="mailto:muhammedfazinek@gmail.com">Email</a>
+                </div>
+            </div>
         </section>
 
         <!-- about -->
         <section class="section" id="about">
-            <h2>About Me</h2>
+            <h2 class="section-title">About Me</h2>
             <div class="about-wrap">
-                <img src="images/profile.jpeg" width="300" alt="Muhammed Fazin">
+                <img class="about-photo" src="images/profile.jpeg" width="300" alt="Muhammed Fazin">
                 <div class="about-text">
                     <p>I am a passionate and self-motivated developer with an interest in technology, problem-solving, and continuous learning. I enjoy exploring new technologies, building practical projects, and developing my skills to create meaningful digital solutions.</p>
                     <p>I believe in learning by doing and constantly challenging myself to improve. My goal is to grow as a Python Full Stack Developer by gaining practical experience, working on real-world projects, and creating innovative web applications.</p>
@@ -51,100 +59,159 @@
         </section>
 
         <!-- skills -->
-        <section class="skills-section" id="skills">
-            <h2>My Skills</h2>
-            <div class="cards">
-                <div class="card">
-                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5 logo">
+        <section class="section section-soft" id="skills">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5 logo">
                     <h3>HTML</h3>
-                    <p>Headings, links, images, lists and forms that build the structure of web pages.</p>
+                    <p>Semantic structure, forms, links and images.</p>
                 </div>
-                <div class="card">
-                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3 logo">
+
+                <div class="skill-card">
+                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3 logo">
                     <h3>CSS</h3>
-                    <p>Colors, fonts, spacing, Flexbox and Grid that make a webpage look good on any screen.</p>
+                    <p>Flexbox, Grid and responsive layouts that work on any screen.</p>
                 </div>
-                <div class="card">
-                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo">
+
+                <div class="skill-card">
+                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript logo">
+                    <h3>JavaScript</h3>
+                    <p>DOM, events, fetch and building interactive pages.</p>
+                </div>
+
+                <div class="skill-card">
+                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python logo">
                     <h3>Python</h3>
-                    <p>Core Python, functions, file handling, and building a web backend with Flask.</p>
+                    <p>Core Python, functions, file handling and JSON.</p>
                 </div>
-                <div class="card">
-                    <div class="skill-logo-group" aria-label="Git and GitHub logos">
-                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git logo">
-                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub logo">
+
+                <div class="skill-card">
+                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flask/flask-original.svg" alt="Flask logo">
+                    <h3>Flask</h3>
+                    <p>Routes and REST APIs that save data for the frontend.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="logo-pair">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git logo">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub logo">
                     </div>
                     <h3>Git &amp; GitHub</h3>
-                    <p>Saving my work with commits and sharing my projects online.</p>
+                    <p>Commits, repositories and sharing work online.</p>
                 </div>
-                <div class="card">
-                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel logo">
+
+                <div class="skill-card">
+                    <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vercel/vercel-original.svg" alt="Vercel logo">
                     <h3>Vercel</h3>
                     <p>Deploying projects so anyone can open them with a link.</p>
                 </div>
+
             </div>
+
             <div class="learning">
-                <strong>Currently learning:</strong>
-                <div class="learning-logos" aria-label="JavaScript, Django, SQL and React">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript logo" title="JavaScript">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django logo" title="Django">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL logo" title="SQL">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React logo" title="React">
-                </div>
+                <p class="learning-title">Currently learning</p>
+                <ul class="learning-list">
+                    <li>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/django/django-plain.svg" alt="" aria-hidden="true">
+                        Django
+                    </li>
+                    <li>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" aria-hidden="true">
+                        SQL
+                    </li>
+                    <li>
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" aria-hidden="true">
+                        React
+                    </li>
+                </ul>
             </div>
         </section>
 
         <!-- projects -->
         <section class="section" id="projects">
-            <h2>My Projects</h2>
-            <div class="cards">
+            <h2 class="section-title">My Projects</h2>
+            <p class="section-sub">Things I have built while learning. Every project is on GitHub.</p>
 
-                <article class="card project">
-                    <img src="images/sample.png" alt="Task Manager screenshot">
-                    <h3>Task Manager</h3>
-                    <p>Full-stack app to add, complete and delete tasks. Tasks are saved by a Flask API, so they stay after a refresh.</p>
-                    <p class="tech"><strong>Tech:</strong> Python, Flask, JavaScript, HTML, CSS</p>
-                    <a class="btn" href="https://github.com/FazinKDY/task-manager" target="_blank" rel="noopener">GitHub</a>
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <img src="images/sample.png" alt="Task Manager screenshot">
+                    </div>
+                    <div class="project-body">
+                        <h3>Task Manager</h3>
+                        <p>Full-stack app to add, complete and delete tasks. A Flask API saves them, so they stay after a refresh.</p>
+                        <ul class="tags">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn-sm btn-outline" href="https://github.com/FazinKDY/task-manager" target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
                 </article>
 
-                <article class="card project">
-                    <img src="images/fintally-login.jpeg" alt="Fintally login page screenshot">
-                    <h3>Expense Tracker (50/30/20)</h3>
-                    <p>Tracks income and spending and compares it with the 50/30/20 budgeting rule: needs, wants and savings.</p>
-                    <p class="tech"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
-                    <a class="btn" href="https://github.com/FazinKDY/YOUR-EXPENSE-REPO" target="_blank" rel="noopener">GitHub</a>
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <img src="images/fintally-login.jpeg" alt="FinTally expense tracker screenshot">
+                    </div>
+                    <div class="project-body">
+                        <h3>FinTally: Expense Tracker</h3>
+                        <p>Tracks income and spending and compares it with the 50/30/20 rule: needs, wants and savings.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn-sm btn-fill" href="https://fazinkdy.github.io/FinTally/" target="_blank" rel="noopener">Live demo</a>
+                            <a class="btn-sm btn-outline" href="https://github.com/FazinKDY/FinTally" target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
                 </article>
 
-                <article class="card project">
-                    <img src="images/fintally-login.jpeg" alt="Fintally login page screenshot">
-                    <h3>Login Page</h3>
-                    <p>A simple and beautiful login page design.</p>
-                    <p class="tech"><strong>Tech:</strong> HTML, CSS</p>
-                    <a class="btn" href="https://github.com/FazinKDY/login-page" target="_blank" rel="noopener">GitHub</a>
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <img src="images/js-calculator.png" alt="JS Calculator screenshot">
+                    </div>
+                    <div class="project-body">
+                        <h3>JS Calculator</h3>
+                        <p>Calculator with keyboard support and correct operator precedence, written without eval().</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-links">
+                            <a class="btn-sm btn-fill" href="https://fazin-js-calculator.vercel.app" target="_blank" rel="noopener">Live demo</a>
+                            <a class="btn-sm btn-outline" href="https://github.com/FazinKDY/js-calculator" target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
                 </article>
 
             </div>
         </section>
 
         <!-- contact -->
-        <section class="section grey" id="contact">
-            <h2>Contact Me</h2>
-            <p>
-                Fill the form below or write to
-                <a href="mailto:muhammedfazinek@gmail.com">muhammedfazinek@gmail.com</a>
-            </p>
-            <p>
-                <a href="https://github.com/FazinKDY" target="_blank" rel="noopener">GitHub</a> |
-                <a href="https://www.linkedin.com/in/muhammed-fazin-ek" target="_blank" rel="noopener">LinkedIn</a>
+        <section class="section section-soft" id="contact">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-sub">
+                Have a project or an opportunity? Fill the form or write to
+                <a href="mailto:muhammedfazinek@gmail.com">muhammedfazinek@gmail.com</a>.
             </p>
 
             <div class="form-box">
                 <form action="https://formspree.io/f/xkjbkene" method="POST">
                     <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
                     <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
                     <label for="message">Your Message</label>
                     <textarea id="message" name="message" placeholder="How can I help you?" required></textarea>
@@ -162,6 +229,10 @@
     <!-- footer -->
     <footer class="footer">
         <p>&copy; 2026 Muhammed Fazin. Built with HTML and CSS.</p>
+        <p class="footer-links">
+            <a href="https://github.com/FazinKDY" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/muhammed-fazin-ek" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
     </footer>
 
 </body>
