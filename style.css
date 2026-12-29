@@ -131,6 +131,10 @@ section[id] {
     font-weight: 600;
 }
 
+.badge:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
 .hero h1 {
     margin: 0;
     font-size: clamp(32px, 6vw, 54px);
@@ -280,19 +284,20 @@ section[id] {
 /* ---------- skills ---------- */
 
 .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
     max-width: 1000px;
     margin: 0 auto;
 }
 
 .skill-card {
+    flex: 0 1 220px;
     padding: 24px 20px;
-    background-color: var(--white);
     border: 1px solid var(--border);
-    border-radius: var(--radius);
     box-shadow: var(--shadow);
+    border-radius: var(--radius);
     text-align: center;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
